@@ -1,6 +1,6 @@
 cask "warp-launch" do
-  version "1.1.9"
-  sha256 "44ce57475fc2732e6ac6ebfb4cec41f3a4c8a407a6c5ea616d988409f78e0942"
+  version "1.1.12"
+  sha256 "2fc57176e016966bcb1ceae2962c2e459d9fb955f28fc442993e4a7210689840"
 
   url "https://github.com/David-Erra/warp-launch/releases/download/v#{version}/WarpLaunch-#{version}.zip"
   name "Warp Launch"
